@@ -1,0 +1,15 @@
+{
+  "name": "darbin",
+  "version": "0.1.0",
+  "description": "Portable verification gate. A Stop hook runs each repo's typecheck+test contract from .claude/verify.json and blocks finishing on failure; a PostToolUse hook fast-formats/lints changed files; a PreToolUse hook guards against reading secrets.",
+  "author": {
+    "name": "rhanesoghlyan"
+  },
+  "keywords": [
+    "verification",
+    "hooks",
+    "typecheck",
+    "lint",
+    "ci"
+  ]
+}

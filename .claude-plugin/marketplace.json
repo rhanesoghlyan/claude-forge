@@ -1,0 +1,14 @@
+{
+  "name": "forge",
+  "owner": {
+    "name": "rhanesoghlyan"
+  },
+  "description": "Personal Claude Code marketplace.",
+  "plugins": [
+    {
+      "name": "darbin",
+      "source": "./plugins/darbin",
+      "description": "Portable verification gate: Stop-hook typecheck+test gate, fast formatter/linter for changed files, and a secret-read guard."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# This plugin repo must contain ZERO secrets or machine-local config.
+# These patterns are a safety net so such files can never be committed here.
+.env
+.env.*
+secrets/
+settings.local.json
+*.local.json
+node_modules/
